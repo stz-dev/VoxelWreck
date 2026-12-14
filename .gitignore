@@ -1,0 +1,28 @@
+# build output
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+dist/
+third_party/lua/obj/
+third_party/lua/liblua.a
+third_party/lua/lua.lib
+res/resource.o
+
+# test output and logs
+*_log.txt
+struct_jobs.txt
+demo_shot_*.bmp
+screenshot.png
+mods/log.txt
+
+# user data
+settings.ini
+worlds/
+maps/*.vxm
+mods/enabled.txt
+
+# tools
+graphify-out/
+.graphifyignore
